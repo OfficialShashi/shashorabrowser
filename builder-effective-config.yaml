@@ -1,0 +1,13 @@
+directories:
+  output: dist
+  buildResources: build
+appId: com.shashora.browser
+productName: Shashora Browser
+win:
+  target: nsis
+  icon: shashora.ico
+nsis:
+  installerIcon: shashora.ico
+  uninstallerIcon: shashora.ico
+files: []
+electronVersion: 40.10.6
